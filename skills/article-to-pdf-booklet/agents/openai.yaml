@@ -1,0 +1,4 @@
+interface:
+  display_name: "Article to PDF Booklet"
+  short_description: "Turn article archives into polished PDF booklets"
+  default_prompt: "Use $article-to-pdf-booklet to turn these articles and images into a polished PDF booklet."

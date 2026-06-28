@@ -1,0 +1,35 @@
+# Local/private manual projects and source archives
+/projects/*
+!/projects/.gitkeep
+/sources/*
+!/sources/.gitkeep
+/tmp/*
+!/tmp/.gitkeep
+
+# Generated outputs
+**/build/
+**/dist/
+*.pdf
+*.zip
+
+# Python/cache/dependencies
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.python-packages/
+/tools/.python-packages/
+.venv/
+venv/
+
+# Local environment and editor files
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Personal exported images and screenshots
+*-contact-sheet.jpg
+codex-clipboard-*.png

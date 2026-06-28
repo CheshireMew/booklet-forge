@@ -1,0 +1,28 @@
+title: "新手册标题"
+subtitle: "副标题"
+author: "作者"
+version: "v0.1"
+language: "zh-CN"
+page:
+  size: "A4"
+  orientation: "portrait"
+  ratio: "1:1.414"
+pdf:
+  owner_password: "change-me-owner"
+cover: "assets/cover.png"
+source_archive: "../../sources/new-manual"
+rules:
+  source_map: "meta/source-map.md"
+  writing_rules: "meta/writing-rules.md"
+  promo_links: "meta/promo-link-placement.md"
+  link_replacements: "meta/link-replacements.json"
+chapters:
+  - id: "00"
+    title: "前言"
+    file: "chapters/00-preface.md"
+  - id: "01"
+    title: "第一章"
+    file: "chapters/01-chapter.md"
+  - id: "98"
+    title: "资料覆盖表"
+    file: "chapters/98-source-coverage.md"
