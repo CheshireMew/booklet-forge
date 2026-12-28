@@ -1,5 +1,7 @@
 # Booklet Forge
 
+**中文** · [한국어](README.ko.md)
+
 Booklet Forge 是一个把文章、网页归档、Markdown 和本地图片整理成 PDF 小册子/手册的工作台。推荐仓库名：`booklet-forge`。
 
 ## 目录职责
